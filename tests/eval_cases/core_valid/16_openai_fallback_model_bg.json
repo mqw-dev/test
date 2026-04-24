@@ -1,0 +1,8 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "openai_compatible",
+    "count":  1,
+    "model_asset_url":  "https://example.com/model5.png",
+    "background_asset_url":  "https://example.com/bg5.png",
+    "prompt":  "connectivity check model bg"
+}

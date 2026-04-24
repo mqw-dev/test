@@ -1,0 +1,11 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "mock",
+    "count":  2,
+    "front_asset_url":  "https://example.com/front5.png",
+    "back_asset_url":  "https://example.com/back5.png",
+    "simulate":  {
+                     "failure_rate":  0.4,
+                     "seed":  5
+                 }
+}

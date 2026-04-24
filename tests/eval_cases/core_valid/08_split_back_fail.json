@@ -1,0 +1,12 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "mock",
+    "count":  1,
+    "front_asset_url":  "https://example.com/front4.png",
+    "back_asset_url":  "https://example.com/back4.png",
+    "simulate":  {
+                     "fail_steps":  [
+                                        "back"
+                                    ]
+                 }
+}

@@ -1,0 +1,9 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "mock",
+    "count":  4,
+    "simulate":  {
+                     "failure_rate":  0.25,
+                     "seed":  42
+                 }
+}

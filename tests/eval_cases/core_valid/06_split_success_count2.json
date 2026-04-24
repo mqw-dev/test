@@ -1,0 +1,7 @@
+﻿{
+    "mode":  "front_back_split",
+    "provider":  "mock",
+    "count":  2,
+    "front_asset_url":  "https://example.com/front2.png",
+    "back_asset_url":  "https://example.com/back2.png"
+}

@@ -1,0 +1,12 @@
+﻿{
+    "mode":  "model_bg_single_step",
+    "provider":  "mock",
+    "count":  1,
+    "model_asset_url":  "https://example.com/model2.png",
+    "background_asset_url":  "https://example.com/bg2.png",
+    "simulate":  {
+                     "fail_steps":  [
+                                        "model_bg_single_step"
+                                    ]
+                 }
+}

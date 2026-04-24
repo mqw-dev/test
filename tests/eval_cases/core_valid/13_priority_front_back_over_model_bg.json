@@ -1,0 +1,9 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "mock",
+    "count":  1,
+    "front_asset_url":  "https://example.com/front6.png",
+    "back_asset_url":  "https://example.com/back6.png",
+    "model_asset_url":  "https://example.com/model4.png",
+    "background_asset_url":  "https://example.com/bg4.png"
+}

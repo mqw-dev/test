@@ -1,0 +1,117 @@
+{
+  "info": {
+    "name": "AIGC Workflow Demo V2",
+    "_postman_id": "8e5ec176-57d5-48d8-8f78-4dc6a18bd350",
+    "description": "Portfolio demo collection for routing, fail-fast, and regression-ready payloads.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create - normal_single",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"auto\",\n  \"count\": 2,\n  \"prompt\": \"basic generation\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/tasks",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "tasks"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create - front_back_split success",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"auto\",\n  \"count\": 1,\n  \"front_asset_url\": \"https://example.com/front.png\",\n  \"back_asset_url\": \"https://example.com/back.png\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/tasks",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "tasks"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create - fail-fast front failure",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"auto\",\n  \"count\": 1,\n  \"front_asset_url\": \"https://example.com/front.png\",\n  \"back_asset_url\": \"https://example.com/back.png\",\n  \"simulate\": { \"fail_steps\": [\"front\"] }\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/tasks",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "tasks"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create - model_bg_single_step",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"auto\",\n  \"count\": 2,\n  \"model_asset_url\": \"https://example.com/model.png\",\n  \"background_asset_url\": \"https://example.com/background.png\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/tasks",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "tasks"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ]
+}
+

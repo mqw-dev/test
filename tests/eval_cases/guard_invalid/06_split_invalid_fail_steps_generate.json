@@ -1,0 +1,12 @@
+﻿{
+    "mode":  "front_back_split",
+    "provider":  "mock",
+    "count":  1,
+    "front_asset_url":  "https://example.com/front8.png",
+    "back_asset_url":  "https://example.com/back8.png",
+    "simulate":  {
+                     "fail_steps":  [
+                                        "generate"
+                                    ]
+                 }
+}

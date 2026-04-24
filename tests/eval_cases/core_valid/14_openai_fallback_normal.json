@@ -1,0 +1,6 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "openai_compatible",
+    "count":  1,
+    "prompt":  "connectivity check normal"
+}

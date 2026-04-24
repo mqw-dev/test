@@ -1,0 +1,11 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "mock",
+    "count":  3,
+    "model_asset_url":  "https://example.com/model3.png",
+    "background_asset_url":  "https://example.com/bg3.png",
+    "simulate":  {
+                     "failure_rate":  0.2,
+                     "seed":  77
+                 }
+}

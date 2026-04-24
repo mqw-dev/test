@@ -1,0 +1,10 @@
+﻿{
+    "mode":  "normal_single",
+    "provider":  "mock",
+    "count":  1,
+    "simulate":  {
+                     "fail_steps":  [
+                                        "front"
+                                    ]
+                 }
+}

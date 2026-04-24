@@ -1,0 +1,6 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "mock",
+    "count":  2,
+    "prompt":  "basic generation"
+}

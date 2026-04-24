@@ -1,0 +1,6 @@
+﻿{
+    "mode":  "model_bg_single_step",
+    "provider":  "mock",
+    "count":  1,
+    "background_asset_url":  "https://example.com/bg_only.png"
+}

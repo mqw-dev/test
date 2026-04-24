@@ -1,0 +1,58 @@
+@baseUrl = http://127.0.0.1:8000
+
+### normal_single
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "mode": "auto",
+  "count": 2,
+  "prompt": "basic generation"
+}
+
+### front_back_split success
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "mode": "auto",
+  "count": 1,
+  "front_asset_url": "https://example.com/front.png",
+  "back_asset_url": "https://example.com/back.png"
+}
+
+### fail-fast example: front fails
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "mode": "auto",
+  "count": 1,
+  "front_asset_url": "https://example.com/front.png",
+  "back_asset_url": "https://example.com/back.png",
+  "simulate": {
+    "fail_steps": ["front"]
+  }
+}
+
+### model_bg_single_step
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "mode": "auto",
+  "count": 2,
+  "model_asset_url": "https://example.com/model.png",
+  "background_asset_url": "https://example.com/background.png"
+}
+
+### invalid request
+POST {{baseUrl}}/tasks
+Content-Type: application/json
+
+{
+  "mode": "front_back_split",
+  "count": 1,
+  "front_asset_url": "https://example.com/front-only.png"
+}
+

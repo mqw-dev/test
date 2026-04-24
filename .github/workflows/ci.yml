@@ -1,0 +1,49 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test-and-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: python -m pytest -q
+
+      - name: Run regression matrix
+        run: python tests/regression_runner.py
+
+      - name: Run evaluation matrix
+        run: python scripts/evaluate.py --payload-dir tests/eval_cases --iterations 2
+
+      - name: Upload regression summary
+        uses: actions/upload-artifact@v4
+        with:
+          name: regression-summary
+          path: tests/regression_summary.json
+          if-no-files-found: error
+
+      - name: Upload eval reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: |
+            artifacts/eval_report.json
+            artifacts/eval_report.md
+          if-no-files-found: error

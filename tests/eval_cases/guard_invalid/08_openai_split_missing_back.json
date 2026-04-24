@@ -1,0 +1,6 @@
+﻿{
+    "mode":  "front_back_split",
+    "provider":  "openai_compatible",
+    "count":  1,
+    "front_asset_url":  "https://example.com/front9.png"
+}

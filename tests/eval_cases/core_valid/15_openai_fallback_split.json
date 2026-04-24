@@ -1,0 +1,8 @@
+﻿{
+    "mode":  "auto",
+    "provider":  "openai_compatible",
+    "count":  1,
+    "front_asset_url":  "https://example.com/front7.png",
+    "back_asset_url":  "https://example.com/back7.png",
+    "prompt":  "connectivity check split"
+}

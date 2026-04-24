@@ -1,0 +1,6 @@
+﻿{
+    "mode":  "normal_single",
+    "provider":  "mock",
+    "count":  1,
+    "prompt":  "normal one"
+}
